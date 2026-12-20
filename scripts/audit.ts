@@ -58,7 +58,7 @@ assert.equal(
 assert.equal(
   JSON.parse(readFileSync("node_modules/node-forge/package.json", "utf8"))
     .version,
-  "1.4.3",
+  "1.4.4",
 );
 
 const lock = Bun.JSON5.parse(readFileSync("bun.lock", "utf8")) as {
@@ -77,7 +77,7 @@ for (const [key, entry] of minimatches) {
   assert.ok(Array.isArray(entry) && typeof entry[0] === "string");
   const version = entry[0].slice("minimatch@".length);
   assert.ok(
-    version === "3.1.5" || version === "11.0.1",
+    version === "3.1.5" || version === "11.0.10",
     `未確認のminimatch: ${version}`,
   );
   const directory = packageDirectory(key);
@@ -94,7 +94,10 @@ for (const [key, entry] of minimatches) {
   }
   versions.add(version);
 }
-assert.ok(versions.has("3.1.5"), "minimatch構成の再確認が必要です");
+assert.ok(
+  versions.has("3.1.5") && versions.has("11.0.10"),
+  "minimatch構成の再確認が必要です",
+);
 
 const regression = Bun.spawnSync(
   [
