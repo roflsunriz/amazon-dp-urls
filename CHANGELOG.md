@@ -6,6 +6,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- TypeScriptを7.1系、Bunを1.5.0へ更新し、PrettierをBunネイティブformatterへ移行した。ネイティブlintを既存のWebExtension配布検査と併用し、`web-ext`と監査対象の推移依存を修正版へ更新した。
+
 ### Security
 
 - node-forge を 1.4.3 へ更新し、追加の署名・証明書検証などの脆弱性修正を開発ツールに取り込んだ。

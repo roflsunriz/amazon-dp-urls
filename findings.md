@@ -1,5 +1,6 @@
 # 調査知見
 
+- 2026-12-20: TypeScript 7.1.2とBun 1.5.0へ移行し、PrettierをBunネイティブformatterへ置換した。native lintとweb-ext lint、型検査、57件unit test、build、監査が成功した。web-ext 10.10.0と`css-what`／`minimatch`の限定overrideで脆弱性0件を確認した。
 - headless Firefoxの実クリックではOSクリップボードへコピーされなかった。E2Eは隔離したWindows CIのデスクトップで行い、利用者のローカルFirefoxを操作しない。ローカル実行時は `finally` で元のクリップボードを復元する。
 - Windows作業コピーはCRLF、リポジトリはLF。format後に `git diff --stat` が空なら改行だけの表示差分なのでコミットしない。
 - 上流の厳密な依存範囲は `bun audit fix` だけでは解消しない。`overrides` と `bun.lock` を同時更新し、実効版を確認する。node-forge は公開修正版 1.4.3 を使い、署名構造の回帰テストを維持する。

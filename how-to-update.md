@@ -2,7 +2,7 @@
 
 ## 前提
 
-- Bun 1.3以降
+- Bun 1.5.0以降
 - Node.js 22以降
 - デスクトップ版Firefox
 - E2Eを実行するWindows環境

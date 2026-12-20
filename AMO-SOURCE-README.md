@@ -4,7 +4,7 @@ This archive contains the complete human-readable source for the submitted Firef
 
 ## Build environment
 
-- Bun 1.3.14
+- Bun 1.5.0
 - Node.js 22 or later (required by `web-ext`)
 - The submitted build was produced on Windows. The build itself uses no platform-specific inputs and can also be reproduced on Mozilla's default Ubuntu reviewer environment.
 

@@ -1,5 +1,10 @@
 # 検証手順
 
+## 2026-12-20: TypeScript 7.1・Bun 1.5への移行
+
+- Bun 1.5.0とTypeScript 7.1.2でnative lint／format、web-ext lint、型検査、57件unit test、build、依存監査を実行して成功した。web-ext 10.10.0と限定overrideで脆弱性0件を確認した。
+- Firefox実機E2E、AMOへの提出・署名・公開は実施していない。
+
 ## 2026-11-04: PR #8 の依存更新
 
 - npm registry の node-forge 1.4.3 と上流の差分を確認した。1.4.1以降は RSA DigestInfo を正規DERと照合し、1.4.3では Ed25519 署名や証明書の制約検証なども修正している。[上流の変更履歴](https://github.com/digitalbazaar/forge/blob/v1.4.3/CHANGELOG.md) を参照。
